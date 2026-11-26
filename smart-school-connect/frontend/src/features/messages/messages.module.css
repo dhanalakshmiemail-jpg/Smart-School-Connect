@@ -1,0 +1,22 @@
+.layout { display: grid; grid-template-columns: 320px minmax(0, 1fr); gap: 16px; min-height: 560px; }
+.pane { background: var(--c-surface); border: 1px solid var(--c-border); border-radius: var(--radius-lg); box-shadow: var(--shadow-sm); display: flex; flex-direction: column; min-height: 0; overflow: hidden; }
+.paneHead { padding: 14px 16px; border-bottom: 1px solid var(--c-border); display: flex; align-items: center; justify-content: space-between; gap: 8px; font-weight: 700; }
+.convList { list-style: none; margin: 0; padding: 6px; overflow-y: auto; max-height: 560px; }
+.conv { width: 100%; text-align: left; background: transparent; border: 0; border-radius: var(--radius-md); padding: 10px 12px; cursor: pointer; display: flex; gap: 10px; align-items: flex-start; color: inherit; font: inherit; }
+.conv:hover { background: var(--c-surface-2); }
+.convActive { background: var(--c-primary-soft); }
+.convName { font-weight: 700; margin: 0; }
+.convMeta { margin: 2px 0 0; font-size: 0.8rem; color: var(--c-muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; max-width: 210px; }
+.thread { flex: 1; overflow-y: auto; padding: 16px; display: flex; flex-direction: column; gap: 10px; min-height: 280px; max-height: 480px; background: var(--c-surface-2); }
+.bubble { max-width: min(78%, 520px); padding: 10px 14px; border-radius: 16px; line-height: 1.5; overflow-wrap: anywhere; white-space: pre-wrap; }
+.mine { align-self: flex-end; background: var(--c-primary); color: var(--c-primary-ink); border-bottom-right-radius: 4px; }
+.theirs { align-self: flex-start; background: var(--c-surface); border: 1px solid var(--c-border); border-bottom-left-radius: 4px; }
+.stamp { font-size: 0.72rem; opacity: 0.8; margin-top: 4px; display: block; }
+.subject { font-weight: 700; display: block; margin-bottom: 2px; }
+.composer { padding: 14px 16px; border-top: 1px solid var(--c-border); display: grid; gap: 10px; background: var(--c-surface); }
+.badge { background: var(--c-primary); color: var(--c-primary-ink); border-radius: 99px; font-size: 0.7rem; font-weight: 700; padding: 2px 7px; margin-left: auto; flex: none; }
+.empty { display: grid; place-items: center; flex: 1; padding: 24px; }
+@media (max-width: 900px) {
+  .layout { grid-template-columns: 1fr; }
+  .hideOnMobile { display: none; }
+}
