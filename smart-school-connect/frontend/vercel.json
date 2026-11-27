@@ -1,7 +1,7 @@
 {
   "$schema": "https://vercel.sh",
   "rewrites": [
-    { "source": "/api/:path*", "destination": "https://vercel.app*" },
+    { "source": "/api/:path*", "destination": "https://backend-zxc1.vercel.app*" },
     { "source": "/(.*)", "destination": "/index.html" }
   ]
 }
